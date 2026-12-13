@@ -23,7 +23,7 @@
 ## Dev
 
 - 🧩 [eslint-plugin-ts-pattern](https://github.com/Danilqa/eslint-plugin-ts-pattern) (2026) - use ts-pattern's exhaustive match instead of string-union checks
-- 📈 [raycast-oss-stats](https://github.com/Danilqa/raycast-oss-stats) - Raycast widget with the GitHub stars and npm downloads of your open-source projects.
+- 📈 [raycast-oss-stats](https://github.com/Danilqa/raycast-oss-stats) (2026) - Raycast widget with the GitHub stars and npm downloads of your open-source projects.
 
 ## Education
 
