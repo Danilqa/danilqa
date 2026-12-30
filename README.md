@@ -10,11 +10,13 @@
 ## Mobile Apps
 
 - 🃏 [Replica](https://apps.apple.com/ru/app/реплика-вопросы-для-беседы/id1597619469) (~200K downloads, 2022) - a conversation card game
-- 🌙 [Wombly](https://apps.apple.com/app/wombly-baby-white-noise/id6828872566) (2026 – present) - white noise for babies
+- 🌙 [Wombly](https://apps.apple.com/app/wombly-baby-white-noise/id6828872566) (36% week retention, 2026 – present) - white noise for babies
 
 ## Reading
 
+- 🦄 [How to Transform Vim to a Complete IDE?](https://dev.to/dsitdikov/how-to-transform-vim-to-a-complete-ide-2m6f) (~40K reads)
 - ⚡ [Web Performance Handbook](https://github.com/Danilqa/web-performance-handbook) (30+ stars, 2023 – present) - the essentials of web performance in one place
+- 🏎️ [Frontend Optimization: My Journey to Accelerate Load Times in Heavy Frontend](https://dev.to/dsitdikov/my-journey-to-accelerate-load-times-in-heavy-frontend-30c7)
 
 ## Agent Skills
 
